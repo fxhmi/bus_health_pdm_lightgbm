@@ -1,0 +1,52 @@
+feature,mean_abs_shap
+CAN: Mileage (kilometre)_std,2.025886375762852
+CAN: Engine Total Hours (nan)_trend,1.7579263637623959
+CAN: Mileage (kilometre)_residual,1.4943119770015054
+Board voltage (volt)_residual,1.2956532857739262
+Vibration (custom)_trend,0.7612727388168178
+Board voltage (volt)_std,0.677040430052183
+CAN: Brake Switch (custom)_std,0.6269847716432967
+CAN: Total fuel used (L)_trend,0.5711600520839742
+CAN: Engine temperature (°С)_residual,0.38980267933751594
+CAN: Total fuel used (L)_residual,0.38485511678141116
+CAN: Fuel rate (l/h)_trend,0.38332548716181225
+CAN: Fuel level (L)_residual,0.37752885057599983
+CAN: Throttle (nan)_trend,0.3619278048177041
+CAN: Engine temperature (°С)_trend,0.3531630491362304
+CAN: RPM (rpm)_residual,0.345176386164596
+CAN: RPM (rpm)_trend,0.29623671150621067
+CAN: Fuel level (L)_std,0.2937863389138277
+CAN: Mileage (kilometre)_trend,0.276640738499308
+Board voltage (volt)_trend,0.26903558974708225
+CAN: Brake Switch (custom)_residual,0.2670951445080119
+CAN: Ambient air temperature (celsius)_std,0.26697283492160173
+CAN: Fuel level (L)_trend,0.24938265053310987
+Vibration (custom)_std,0.21312936567439109
+CAN: Brake pedal position (percent)_std,0.2114105211519559
+Vibration (custom)_residual,0.20869977372056303
+CAN: Engine load (nan)_std,0.20101174987694795
+CAN: Throttle (nan)_std,0.17418267349441632
+CAN: Engine Total Hours (nan)_std,0.16878477194887373
+CAN: Fuel economy (L/100km)_trend,0.16108539063508837
+CAN: Fuel economy (L/100km)_std,0.1610274501170808
+CAN: Brake Switch (custom)_trend,0.1599446229149142
+CAN: RPM (rpm)_std,0.15969546470147686
+CAN: Fuel economy (L/100km)_residual,0.15282739978718665
+CAN: Ambient air temperature (celsius)_residual,0.12901250080228385
+CAN: Speed (km/h)_trend,0.11548187229872027
+CAN: Accelerator pedal position (percent)_std,0.1032761272447127
+CAN: Engine temperature (°С)_std,0.10162565021387232
+CAN: Engine Total Hours (nan)_residual,0.08535752557915822
+CAN: Ambient air temperature (celsius)_trend,0.08491648444904439
+CAN: Brake pedal position (percent)_trend,0.08425756807977043
+CAN: Speed (km/h)_residual,0.0797363934166546
+anomaly_score,0.07773844397929267
+CAN: Speed (km/h)_std,0.07271926812835088
+CAN: Engine load (nan)_trend,0.07256404690181066
+CAN: Accelerator pedal position (percent)_trend,0.06710407152277172
+CAN: Total fuel used (L)_std,0.06580478568859875
+CAN: Fuel rate (l/h)_residual,0.056461329951163285
+CAN: Accelerator pedal position (percent)_residual,0.041865070230073326
+CAN: Fuel rate (l/h)_std,0.04043693294971126
+CAN: Brake pedal position (percent)_residual,0.03242887931005676
+CAN: Throttle (nan)_residual,0.011214952829869338
